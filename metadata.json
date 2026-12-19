@@ -1,0 +1,6 @@
+{
+  "name": "UOR-LogSuite Workbench",
+  "description": "Deterministic discrete logarithmic operator suite, exhaustive R8/GF(2^8) conformance verifier, OWL/Lean 4 spec explorer, and emergent computation labs over Z/2^nZ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
